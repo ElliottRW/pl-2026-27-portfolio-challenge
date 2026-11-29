@@ -2333,7 +2333,7 @@
   {
     "id": "401879227",
     "utcDate": "2026-11-28T15:00Z",
-    "status": "TIMED",
+    "status": "FINISHED",
     "matchday": 12,
     "homeTeam": {
       "name": "Leeds United",
@@ -2344,17 +2344,17 @@
       "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png"
     },
     "score": {
-      "winner": null,
+      "winner": "HOME_TEAM",
       "fullTime": {
-        "home": null,
-        "away": null
+        "home": 3,
+        "away": 0
       }
     }
   },
   {
     "id": "401879226",
     "utcDate": "2026-11-28T15:00Z",
-    "status": "TIMED",
+    "status": "FINISHED",
     "matchday": 12,
     "homeTeam": {
       "name": "Manchester United",
@@ -2365,17 +2365,17 @@
       "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png"
     },
     "score": {
-      "winner": null,
+      "winner": "AWAY_TEAM",
       "fullTime": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 4
       }
     }
   },
   {
     "id": "401878752",
     "utcDate": "2026-11-28T17:30Z",
-    "status": "TIMED",
+    "status": "FINISHED",
     "matchday": 12,
     "homeTeam": {
       "name": "Ipswich Town",
@@ -2386,10 +2386,10 @@
       "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png"
     },
     "score": {
-      "winner": null,
+      "winner": "DRAW",
       "fullTime": {
-        "home": null,
-        "away": null
+        "home": 2,
+        "away": 2
       }
     }
   },
