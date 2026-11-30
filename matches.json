@@ -2396,7 +2396,7 @@
   {
     "id": "401879229",
     "utcDate": "2026-11-29T12:00Z",
-    "status": "TIMED",
+    "status": "FINISHED",
     "matchday": 12,
     "homeTeam": {
       "name": "Everton",
@@ -2407,17 +2407,17 @@
       "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png"
     },
     "score": {
-      "winner": null,
+      "winner": "DRAW",
       "fullTime": {
-        "home": null,
-        "away": null
+        "home": 1,
+        "away": 1
       }
     }
   },
   {
     "id": "401879231",
     "utcDate": "2026-11-29T14:05Z",
-    "status": "TIMED",
+    "status": "FINISHED",
     "matchday": 12,
     "homeTeam": {
       "name": "Brighton & Hove Albion",
@@ -2428,17 +2428,17 @@
       "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png"
     },
     "score": {
-      "winner": null,
+      "winner": "AWAY_TEAM",
       "fullTime": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 1
       }
     }
   },
   {
     "id": "401879230",
     "utcDate": "2026-11-29T14:05Z",
-    "status": "TIMED",
+    "status": "FINISHED",
     "matchday": 12,
     "homeTeam": {
       "name": "Crystal Palace",
@@ -2449,17 +2449,17 @@
       "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png"
     },
     "score": {
-      "winner": null,
+      "winner": "AWAY_TEAM",
       "fullTime": {
-        "home": null,
-        "away": null
+        "home": 2,
+        "away": 3
       }
     }
   },
   {
     "id": "401879228",
     "utcDate": "2026-11-29T14:05Z",
-    "status": "TIMED",
+    "status": "FINISHED",
     "matchday": 12,
     "homeTeam": {
       "name": "Fulham",
@@ -2470,17 +2470,17 @@
       "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png"
     },
     "score": {
-      "winner": null,
+      "winner": "AWAY_TEAM",
       "fullTime": {
-        "home": null,
-        "away": null
+        "home": 1,
+        "away": 2
       }
     }
   },
   {
     "id": "401879224",
     "utcDate": "2026-11-29T14:05Z",
-    "status": "TIMED",
+    "status": "FINISHED",
     "matchday": 12,
     "homeTeam": {
       "name": "Sunderland",
@@ -2491,17 +2491,17 @@
       "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png"
     },
     "score": {
-      "winner": null,
+      "winner": "AWAY_TEAM",
       "fullTime": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 2
       }
     }
   },
   {
     "id": "401878753",
     "utcDate": "2026-11-29T16:30Z",
-    "status": "TIMED",
+    "status": "FINISHED",
     "matchday": 12,
     "homeTeam": {
       "name": "Arsenal",
@@ -2512,10 +2512,10 @@
       "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png"
     },
     "score": {
-      "winner": null,
+      "winner": "DRAW",
       "fullTime": {
-        "home": null,
-        "away": null
+        "home": 2,
+        "away": 2
       }
     }
   },
