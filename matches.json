@@ -2522,7 +2522,7 @@
   {
     "id": "401879221",
     "utcDate": "2026-12-01T20:00Z",
-    "status": "TIMED",
+    "status": "FINISHED",
     "matchday": 13,
     "homeTeam": {
       "name": "Coventry City",
@@ -2533,17 +2533,17 @@
       "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png"
     },
     "score": {
-      "winner": null,
+      "winner": "HOME_TEAM",
       "fullTime": {
-        "home": null,
-        "away": null
+        "home": 2,
+        "away": 0
       }
     }
   },
   {
     "id": "401879222",
     "utcDate": "2026-12-02T19:30Z",
-    "status": "TIMED",
+    "status": "FINISHED",
     "matchday": 13,
     "homeTeam": {
       "name": "Chelsea",
@@ -2554,17 +2554,17 @@
       "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png"
     },
     "score": {
-      "winner": null,
+      "winner": "HOME_TEAM",
       "fullTime": {
-        "home": null,
-        "away": null
+        "home": 2,
+        "away": 1
       }
     }
   },
   {
     "id": "401879220",
     "utcDate": "2026-12-02T19:30Z",
-    "status": "TIMED",
+    "status": "FINISHED",
     "matchday": 13,
     "homeTeam": {
       "name": "Hull City",
@@ -2575,17 +2575,17 @@
       "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png"
     },
     "score": {
-      "winner": null,
+      "winner": "DRAW",
       "fullTime": {
-        "home": null,
-        "away": null
+        "home": 1,
+        "away": 1
       }
     }
   },
   {
     "id": "401879219",
     "utcDate": "2026-12-02T19:30Z",
-    "status": "TIMED",
+    "status": "FINISHED",
     "matchday": 13,
     "homeTeam": {
       "name": "Liverpool",
@@ -2596,17 +2596,17 @@
       "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png"
     },
     "score": {
-      "winner": null,
+      "winner": "HOME_TEAM",
       "fullTime": {
-        "home": null,
-        "away": null
+        "home": 2,
+        "away": 1
       }
     }
   },
   {
     "id": "401879218",
     "utcDate": "2026-12-02T19:30Z",
-    "status": "TIMED",
+    "status": "FINISHED",
     "matchday": 13,
     "homeTeam": {
       "name": "Manchester City",
@@ -2617,17 +2617,17 @@
       "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png"
     },
     "score": {
-      "winner": null,
+      "winner": "HOME_TEAM",
       "fullTime": {
-        "home": null,
-        "away": null
+        "home": 2,
+        "away": 0
       }
     }
   },
   {
     "id": "401879223",
     "utcDate": "2026-12-02T20:15Z",
-    "status": "TIMED",
+    "status": "FINISHED",
     "matchday": 13,
     "homeTeam": {
       "name": "AFC Bournemouth",
@@ -2638,17 +2638,17 @@
       "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png"
     },
     "score": {
-      "winner": null,
+      "winner": "DRAW",
       "fullTime": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 0
       }
     }
   },
   {
     "id": "401878751",
     "utcDate": "2026-12-02T20:15Z",
-    "status": "TIMED",
+    "status": "FINISHED",
     "matchday": 13,
     "homeTeam": {
       "name": "Aston Villa",
@@ -2659,17 +2659,17 @@
       "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png"
     },
     "score": {
-      "winner": null,
+      "winner": "HOME_TEAM",
       "fullTime": {
-        "home": null,
-        "away": null
+        "home": 2,
+        "away": 1
       }
     }
   },
   {
     "id": "401878750",
     "utcDate": "2026-12-02T20:15Z",
-    "status": "TIMED",
+    "status": "FINISHED",
     "matchday": 13,
     "homeTeam": {
       "name": "Brentford",
@@ -2680,17 +2680,17 @@
       "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png"
     },
     "score": {
-      "winner": null,
+      "winner": "DRAW",
       "fullTime": {
-        "home": null,
-        "away": null
+        "home": 1,
+        "away": 1
       }
     }
   },
   {
     "id": "401879217",
     "utcDate": "2026-12-02T20:15Z",
-    "status": "TIMED",
+    "status": "FINISHED",
     "matchday": 13,
     "homeTeam": {
       "name": "Newcastle United",
@@ -2701,10 +2701,10 @@
       "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png"
     },
     "score": {
-      "winner": null,
+      "winner": "HOME_TEAM",
       "fullTime": {
-        "home": null,
-        "away": null
+        "home": 2,
+        "away": 1
       }
     }
   },
