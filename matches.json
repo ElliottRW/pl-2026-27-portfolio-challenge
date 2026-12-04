@@ -2711,7 +2711,7 @@
   {
     "id": "401878749",
     "utcDate": "2026-12-03T20:00Z",
-    "status": "TIMED",
+    "status": "FINISHED",
     "matchday": 13,
     "homeTeam": {
       "name": "Tottenham Hotspur",
@@ -2722,10 +2722,10 @@
       "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png"
     },
     "score": {
-      "winner": null,
+      "winner": "DRAW",
       "fullTime": {
-        "home": null,
-        "away": null
+        "home": 1,
+        "away": 1
       }
     }
   },
