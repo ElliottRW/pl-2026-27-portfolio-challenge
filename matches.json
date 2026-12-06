@@ -2732,7 +2732,7 @@
   {
     "id": "401879213",
     "utcDate": "2026-12-05T12:30Z",
-    "status": "TIMED",
+    "status": "FINISHED",
     "matchday": 14,
     "homeTeam": {
       "name": "Chelsea",
@@ -2743,17 +2743,17 @@
       "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png"
     },
     "score": {
-      "winner": null,
+      "winner": "HOME_TEAM",
       "fullTime": {
-        "home": null,
-        "away": null
+        "home": 3,
+        "away": 0
       }
     }
   },
   {
     "id": "401879216",
     "utcDate": "2026-12-05T15:00Z",
-    "status": "TIMED",
+    "status": "FINISHED",
     "matchday": 14,
     "homeTeam": {
       "name": "AFC Bournemouth",
@@ -2764,17 +2764,17 @@
       "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png"
     },
     "score": {
-      "winner": null,
+      "winner": "AWAY_TEAM",
       "fullTime": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 2
       }
     }
   },
   {
     "id": "401879215",
     "utcDate": "2026-12-05T15:00Z",
-    "status": "TIMED",
+    "status": "FINISHED",
     "matchday": 14,
     "homeTeam": {
       "name": "Aston Villa",
@@ -2785,17 +2785,17 @@
       "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png"
     },
     "score": {
-      "winner": null,
+      "winner": "DRAW",
       "fullTime": {
-        "home": null,
-        "away": null
+        "home": 3,
+        "away": 3
       }
     }
   },
   {
     "id": "401879211",
     "utcDate": "2026-12-05T15:00Z",
-    "status": "TIMED",
+    "status": "FINISHED",
     "matchday": 14,
     "homeTeam": {
       "name": "Leeds United",
@@ -2806,17 +2806,17 @@
       "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png"
     },
     "score": {
-      "winner": null,
+      "winner": "HOME_TEAM",
       "fullTime": {
-        "home": null,
-        "away": null
+        "home": 2,
+        "away": 1
       }
     }
   },
   {
     "id": "401879210",
-    "utcDate": "2026-12-05T15:00Z",
-    "status": "TIMED",
+    "utcDate": "2026-12-05T16:35Z",
+    "status": "FINISHED",
     "matchday": 14,
     "homeTeam": {
       "name": "Manchester United",
@@ -2827,17 +2827,17 @@
       "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png"
     },
     "score": {
-      "winner": null,
+      "winner": "HOME_TEAM",
       "fullTime": {
-        "home": null,
-        "away": null
+        "home": 3,
+        "away": 1
       }
     }
   },
   {
     "id": "401878747",
     "utcDate": "2026-12-05T17:30Z",
-    "status": "TIMED",
+    "status": "FINISHED",
     "matchday": 14,
     "homeTeam": {
       "name": "Nottingham Forest",
@@ -2848,17 +2848,17 @@
       "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png"
     },
     "score": {
-      "winner": null,
+      "winner": "DRAW",
       "fullTime": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 0
       }
     }
   },
   {
     "id": "401879214",
     "utcDate": "2026-12-05T20:00Z",
-    "status": "TIMED",
+    "status": "FINISHED",
     "matchday": 14,
     "homeTeam": {
       "name": "Brentford",
@@ -2869,10 +2869,10 @@
       "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png"
     },
     "score": {
-      "winner": null,
+      "winner": "DRAW",
       "fullTime": {
-        "home": null,
-        "away": null
+        "home": 1,
+        "away": 1
       }
     }
   },
