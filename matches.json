@@ -2942,7 +2942,7 @@
   {
     "id": "401879206",
     "utcDate": "2026-12-12T15:00Z",
-    "status": "TIMED",
+    "status": "FINISHED",
     "matchday": 15,
     "homeTeam": {
       "name": "Fulham",
@@ -2953,17 +2953,17 @@
       "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png"
     },
     "score": {
-      "winner": null,
+      "winner": "AWAY_TEAM",
       "fullTime": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 2
       }
     }
   },
   {
     "id": "401878744",
     "utcDate": "2026-12-12T15:00Z",
-    "status": "TIMED",
+    "status": "FINISHED",
     "matchday": 15,
     "homeTeam": {
       "name": "Ipswich Town",
@@ -2974,17 +2974,17 @@
       "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png"
     },
     "score": {
-      "winner": null,
+      "winner": "AWAY_TEAM",
       "fullTime": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 3
       }
     }
   },
   {
     "id": "401878743",
     "utcDate": "2026-12-12T15:00Z",
-    "status": "TIMED",
+    "status": "FINISHED",
     "matchday": 15,
     "homeTeam": {
       "name": "Liverpool",
@@ -2995,10 +2995,10 @@
       "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png"
     },
     "score": {
-      "winner": null,
+      "winner": "DRAW",
       "fullTime": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 0
       }
     }
   },
