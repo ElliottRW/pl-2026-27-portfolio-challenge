@@ -3152,7 +3152,7 @@
   {
     "id": "401879203",
     "utcDate": "2026-12-19T12:30Z",
-    "status": "TIMED",
+    "status": "FINISHED",
     "matchday": 16,
     "homeTeam": {
       "name": "Brentford",
@@ -3163,17 +3163,17 @@
       "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png"
     },
     "score": {
-      "winner": null,
+      "winner": "AWAY_TEAM",
       "fullTime": {
-        "home": null,
-        "away": null
+        "home": 1,
+        "away": 4
       }
     }
   },
   {
     "id": "401878740",
     "utcDate": "2026-12-19T15:00Z",
-    "status": "TIMED",
+    "status": "FINISHED",
     "matchday": 16,
     "homeTeam": {
       "name": "AFC Bournemouth",
@@ -3184,17 +3184,17 @@
       "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png"
     },
     "score": {
-      "winner": null,
+      "winner": "DRAW",
       "fullTime": {
-        "home": null,
-        "away": null
+        "home": 1,
+        "away": 1
       }
     }
   },
   {
     "id": "401879201",
     "utcDate": "2026-12-19T15:00Z",
-    "status": "TIMED",
+    "status": "FINISHED",
     "matchday": 16,
     "homeTeam": {
       "name": "Leeds United",
@@ -3205,17 +3205,17 @@
       "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png"
     },
     "score": {
-      "winner": null,
+      "winner": "HOME_TEAM",
       "fullTime": {
-        "home": null,
-        "away": null
+        "home": 3,
+        "away": 0
       }
     }
   },
   {
     "id": "401879199",
     "utcDate": "2026-12-19T15:00Z",
-    "status": "TIMED",
+    "status": "FINISHED",
     "matchday": 16,
     "homeTeam": {
       "name": "Manchester City",
@@ -3226,17 +3226,17 @@
       "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png"
     },
     "score": {
-      "winner": null,
+      "winner": "HOME_TEAM",
       "fullTime": {
-        "home": null,
-        "away": null
+        "home": 2,
+        "away": 1
       }
     }
   },
   {
     "id": "401879200",
     "utcDate": "2026-12-19T17:30Z",
-    "status": "TIMED",
+    "status": "FINISHED",
     "matchday": 16,
     "homeTeam": {
       "name": "Liverpool",
@@ -3247,10 +3247,10 @@
       "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png"
     },
     "score": {
-      "winner": null,
+      "winner": "HOME_TEAM",
       "fullTime": {
-        "home": null,
-        "away": null
+        "home": 2,
+        "away": 1
       }
     }
   },
