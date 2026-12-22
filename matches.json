@@ -3341,7 +3341,7 @@
   {
     "id": "401879202",
     "utcDate": "2026-12-21T20:00Z",
-    "status": "TIMED",
+    "status": "FINISHED",
     "matchday": 16,
     "homeTeam": {
       "name": "Chelsea",
@@ -3352,10 +3352,10 @@
       "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png"
     },
     "score": {
-      "winner": null,
+      "winner": "AWAY_TEAM",
       "fullTime": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 2
       }
     }
   },
