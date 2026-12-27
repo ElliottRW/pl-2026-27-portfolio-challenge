@@ -3362,7 +3362,7 @@
   {
     "id": "401878737",
     "utcDate": "2026-12-26T12:30Z",
-    "status": "TIMED",
+    "status": "FINISHED",
     "matchday": 17,
     "homeTeam": {
       "name": "Aston Villa",
@@ -3373,17 +3373,17 @@
       "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png"
     },
     "score": {
-      "winner": null,
+      "winner": "HOME_TEAM",
       "fullTime": {
-        "home": null,
-        "away": null
+        "home": 2,
+        "away": 0
       }
     }
   },
   {
     "id": "401879197",
     "utcDate": "2026-12-26T15:00Z",
-    "status": "TIMED",
+    "status": "FINISHED",
     "matchday": 17,
     "homeTeam": {
       "name": "Everton",
@@ -3394,17 +3394,17 @@
       "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png"
     },
     "score": {
-      "winner": null,
+      "winner": "AWAY_TEAM",
       "fullTime": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 2
       }
     }
   },
   {
     "id": "401878734",
     "utcDate": "2026-12-26T15:00Z",
-    "status": "TIMED",
+    "status": "FINISHED",
     "matchday": 17,
     "homeTeam": {
       "name": "Fulham",
@@ -3415,17 +3415,17 @@
       "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png"
     },
     "score": {
-      "winner": null,
+      "winner": "AWAY_TEAM",
       "fullTime": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 4
       }
     }
   },
   {
     "id": "401879196",
     "utcDate": "2026-12-26T15:00Z",
-    "status": "TIMED",
+    "status": "FINISHED",
     "matchday": 17,
     "homeTeam": {
       "name": "Ipswich Town",
@@ -3436,17 +3436,17 @@
       "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png"
     },
     "score": {
-      "winner": null,
+      "winner": "DRAW",
       "fullTime": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 0
       }
     }
   },
   {
     "id": "401878731",
     "utcDate": "2026-12-26T15:00Z",
-    "status": "TIMED",
+    "status": "FINISHED",
     "matchday": 17,
     "homeTeam": {
       "name": "Tottenham Hotspur",
@@ -3457,17 +3457,17 @@
       "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png"
     },
     "score": {
-      "winner": null,
+      "winner": "HOME_TEAM",
       "fullTime": {
-        "home": null,
-        "away": null
+        "home": 1,
+        "away": 0
       }
     }
   },
   {
     "id": "401878733",
     "utcDate": "2026-12-26T17:30Z",
-    "status": "TIMED",
+    "status": "FINISHED",
     "matchday": 17,
     "homeTeam": {
       "name": "Hull City",
@@ -3478,17 +3478,17 @@
       "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png"
     },
     "score": {
-      "winner": null,
+      "winner": "DRAW",
       "fullTime": {
-        "home": null,
-        "away": null
+        "home": 1,
+        "away": 1
       }
     }
   },
   {
     "id": "401878732",
     "utcDate": "2026-12-26T20:00Z",
-    "status": "TIMED",
+    "status": "FINISHED",
     "matchday": 17,
     "homeTeam": {
       "name": "Newcastle United",
@@ -3499,10 +3499,10 @@
       "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png"
     },
     "score": {
-      "winner": null,
+      "winner": "AWAY_TEAM",
       "fullTime": {
-        "home": null,
-        "away": null
+        "home": 1,
+        "away": 2
       }
     }
   },
