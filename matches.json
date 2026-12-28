@@ -3509,7 +3509,7 @@
   {
     "id": "401878736",
     "utcDate": "2026-12-27T14:00Z",
-    "status": "TIMED",
+    "status": "FINISHED",
     "matchday": 17,
     "homeTeam": {
       "name": "Coventry City",
@@ -3520,17 +3520,17 @@
       "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png"
     },
     "score": {
-      "winner": null,
+      "winner": "AWAY_TEAM",
       "fullTime": {
-        "home": null,
-        "away": null
+        "home": 1,
+        "away": 3
       }
     }
   },
   {
     "id": "401879195",
     "utcDate": "2026-12-27T16:30Z",
-    "status": "TIMED",
+    "status": "FINISHED",
     "matchday": 17,
     "homeTeam": {
       "name": "Manchester United",
@@ -3541,17 +3541,17 @@
       "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png"
     },
     "score": {
-      "winner": null,
+      "winner": "HOME_TEAM",
       "fullTime": {
-        "home": null,
-        "away": null
+        "home": 2,
+        "away": 0
       }
     }
   },
   {
     "id": "401878735",
     "utcDate": "2026-12-27T19:00Z",
-    "status": "TIMED",
+    "status": "FINISHED",
     "matchday": 17,
     "homeTeam": {
       "name": "Crystal Palace",
@@ -3562,10 +3562,10 @@
       "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png"
     },
     "score": {
-      "winner": null,
+      "winner": "DRAW",
       "fullTime": {
-        "home": null,
-        "away": null
+        "home": 1,
+        "away": 1
       }
     }
   },
